@@ -56,23 +56,23 @@ recommendation engine.
     <td align="center" valign="center">
 <img src="https://github.com/urmil255/Final-project-react/assets/66735328/bb08b49f-d0b7-4871-aede-bf22721a5f2f" height="300" width="225"> <br>Urmil Trivedi <br> Developer</br><br><a href="mailto:ut24256n@pace.edu">ut24256n@pace.edu</a></td></br>
     <td align="center" valign="center">
-<img src="https://github.com/urmil255/Final-project-react/assets/66735328/ebae30f5-c6f5-4b82-8e10-eb11d5527847" height="300" width="225"><br>Dhyey Dave<br>Developer</br><br><a href="mailto:[dd28633n@pace.edu](mailto:dd28633n@pace.edu)">[dd28633n@pace.edu](mailto:dd28633n@pace.edu)</a></td></br>
+<img src="https://github.com/urmil255/Final-project-react/assets/66735328/ebae30f5-c6f5-4b82-8e10-eb11d5527847" height="300" width="225"><br>Dhyey Dave<br>Developer</br><br><a href="mailto:dd28633n@pace.edu">dd28633n@pace.edu</a></td></br>
     <td align="center" valign="center">
-<img src="https://github.com/urmil255/Final-project-react/assets/66735328/917849dd-a2d0-4560-ab61-2cf44bba09c5" height="300" width="225"><br>Nisarg Bhuva <br>Scrum Master</br><br><a href="mailto:[nb95325n@pace.edu](mailto:nb95325n@pace.edu)">[nb95325n@pace.edu](mailto:nb95325n@pace.edu)</a></td></br>
+<img src="https://github.com/urmil255/Final-project-react/assets/66735328/917849dd-a2d0-4560-ab61-2cf44bba09c5" height="300" width="225"><br>Nisarg Bhuva <br>Scrum Master</br><br><a href="mailto:nb95325n@pace.edu">nb95325n@pace.edu</a></td></br>
 <td align="center" valign="center">
 <img src="https://github.com/urmil255/Final-project-react/assets/66735328/d305b48c-0523-4211-9621-f4d06e35d652
-" height="300" width="225"><br>Krushil Sheladiya <br>Developer</br><br><a href="mailto:[ks84830n@pace.edu](mailto:ks84830n@pace.edu)">[ks84830n@pace.edu](mailto:ks84830n@pace.edu)</a></td></br>
+" height="300" width="225"><br>Krushil Sheladiya <br>Developer</br><br><a href="mailto:ks84830n@pace.edu">ks84830n@pace.edu</a></td></br>
   </tr>
   <tr>
    <td align="center" valign="center">
-<img src="https://github.com/urmil255/Final-project-react/assets/66735328/22900d08-0efd-473e-9f54-5718e4094876" height="300" width="225"><br>Bhavik Chopra <br>Data Scientist</br><br><a href="mailto:[bc04992n@pace.edu](mailto:bc04992n@pace.edu)">[bc04992n@pace.edu](mailto:bc04992n@pace.edu)</a></td></br>
+<img src="https://github.com/urmil255/Final-project-react/assets/66735328/22900d08-0efd-473e-9f54-5718e4094876" height="300" width="225"><br>Bhavik Chopra <br>Data Scientist</br><br><a href="mailto:bc04992n@pace.edu">bc04992n@pace.edu</a></td></br>
     <td align="center" valign="center">
-<img src="https://github.com/urmil255/Final-project-react/assets/66735328/47035587-a126-4167-bcea-aa4cc8e1de53" height="300" width="225"><br>Mahesh Nakka <br>QA Tester</br><br><a href="mailto:[mn01776n@pace.edu](mailto:mn01776n@pace.edu)">[mn01776n@pace.edu](mailto:mn01776n@pace.edu)</a></td></br>
+<img src="https://github.com/urmil255/Final-project-react/assets/66735328/47035587-a126-4167-bcea-aa4cc8e1de53" height="300" width="225"><br>Mahesh Nakka <br>QA Tester</br><br><a href="mailto:mn01776n@pace.edu">mn01776n@pace.edu</a></td></br>
 <td align="center" valign="center">
-<img src="https://github.com/urmil255/Final-project-react/assets/66735328/6bc8fa47-0624-4312-a845-695da3981502" height="300" width="225"><br>Shane Parmar <br>Product Owner</br><br><a href="mailto:[sp91003n@pace.edu](mailto:sp91003n@pace.edu)">[sp91003n@pace.edu](mailto:sp91003n@pace.edu)</a></td></br>
+<img src="https://github.com/urmil255/Final-project-react/assets/66735328/6bc8fa47-0624-4312-a845-695da3981502" height="300" width="225"><br>Shane Parmar <br>Product Owner</br><br><a href="mailto:sp91003n@pace.edu">sp91003n@pace.edu</a></td></br>
 <td align="center" valign="center">
 <img src="https://github.com/urmil255/Final-project-react/assets/66735328/2059ec8a-d1a0-4863-8757-b41c70eb915f
-" height="300" width="225"><br>Vijay Devkate <br>ML Engineer</br><br><a href="mailto:[vd19129@pace.edu](mailto:vd19129@pace.edu)">[vd19129@pace.edu](mailto:vd19129@pace.edu)</a></td></br>
+" height="300" width="225"><br>Vijay Devkate <br>ML Engineer</br><br><a href="mailto:vd19129@pace.edu">vd19129@pace.edu</a></td></br>
   </tr>
 </table>
 
