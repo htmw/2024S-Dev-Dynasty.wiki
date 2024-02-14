@@ -180,10 +180,6 @@ recommendation engine.
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://www.youtube.com/)
 <br />1b. <a id="raw-url" href="" >Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
- 
-## Sprint Burndown Charts and Completed Tasks
-
-1. [Sprint 1 Burndown and Completed Tasks]()
 
 ## Retrospectives
 
