@@ -45,7 +45,8 @@ recommendation engine.
 ***
 
 
-[View Project Description as PDF](https://github.com/htmw/2024S-Dev-Dynasty) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty">Download Project Description as Word Document</a>
+
+[View Project Description as PDF](https://github.com/htmw/2024S-Dev-Dynasty) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/files/14289193/Project.Description.submission.file.docx">Download Project Description as Word Document</a>
 ***
 
 # Team members
