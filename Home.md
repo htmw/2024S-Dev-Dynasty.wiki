@@ -187,7 +187,7 @@ recommendation engine.
 
 ## Retrospectives
 
-1. [Watch Sprint 1 Retrospective]() | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/assets/76675965/a7872692-668d-424c-8e06-446e933da6da) 
+1. [Watch Sprint 1 Retrospective](https://youtu.be/Njzo5kKOyFI) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/assets/76675965/a7872692-668d-424c-8e06-446e933da6da) 
 
 ## Team Working Agreement
 
