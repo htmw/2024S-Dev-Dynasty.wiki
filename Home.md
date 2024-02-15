@@ -174,17 +174,17 @@ recommendation engine.
 
 ### Sprint 1
 
-1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=18HWzSzQ2aA&ab_channel=MaheshSagar) | [Click here to download mp4 File]()
-<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/develirable%201.pdf)
-<br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/develirable%201.pptx" >Download Deliverable 1 Presentation Slides as PowerPoint</a>
+1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=18HWzSzQ2aA&ab_channel=MaheshSagar) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/Deliverable-1_Presentation.mp4)
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/develirable%201.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/develirable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 
 ## Retrospectives
 
-1. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=Njzo5kKOyFI&ab_channel=DevDynasty) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/assets/76675965/a7872692-668d-424c-8e06-446e933da6da) 
+1. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=Njzo5kKOyFI&ab_channel=DevDynasty) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/Sprint%201%20Retrospective.mp4) 
 
 ## Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Work%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Work%20Agreement.docx">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/Work%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/Work%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 ***
