@@ -176,7 +176,7 @@ recommendation engine.
 
 ### Sprint 1
 
-1. [Watch Deliverable 1 Presentation Video]() | [Click here to download mp4 File]()
+1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=Njzo5kKOyFI&ab_channel=DevDynasty) | [Click here to download mp4 File]()
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/develirable%201.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/develirable%201.pptx" >Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
