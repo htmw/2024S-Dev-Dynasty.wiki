@@ -62,8 +62,7 @@ recommendation engine.
     <td align="center" valign="center">
 <img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Nisarg%20Bhuva.jpeg" height="300" width="225"><br>Nisarg Bhuva <br>Scrum Master</br><br><a href="mailto:nb95325n@pace.edu">nb95325n@pace.edu</a></td></br>
 <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Krushil%20Sheladiya.jpeg
-" height="300" width="225"><br>Krushil Sheladiya <br>Developer</br><br><a href="mailto:ks84830n@pace.edu">ks84830n@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Krushil%20Sheladiya.jpeg" height="300" width="225"><br>Krushil Sheladiya <br>Developer</br><br><a href="mailto:ks84830n@pace.edu">ks84830n@pace.edu</a></td></br>
   </tr>
   <tr>
    <td align="center" valign="center">
