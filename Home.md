@@ -56,7 +56,7 @@ recommendation engine.
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
 <tr>
     <td align="center" valign="center">
-<img src="https://github.com/urmil255/Final-project-react/assets/66735328/bb08b49f-d0b7-4871-aede-bf22721a5f2f" height="300" width="225"> <br>Urmil Trivedi <br> Developer</br><br><a href="mailto:ut24256n@pace.edu">ut24256n@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Urmil%20Trivedi.jpeg" height="300" width="225"> <br>Urmil Trivedi <br> Developer</br><br><a href="mailto:ut24256n@pace.edu">ut24256n@pace.edu</a></td></br>
     <td align="center" valign="center">
 <img src="https://github.com/urmil255/Final-project-react/assets/66735328/ebae30f5-c6f5-4b82-8e10-eb11d5527847" height="300" width="225"><br>Dhyey Dave<br>Developer</br><br><a href="mailto:dd28633n@pace.edu">dd28633n@pace.edu</a></td></br>
     <td align="center" valign="center">
