@@ -58,11 +58,11 @@ recommendation engine.
     <td align="center" valign="center">
 <img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Urmil%20Trivedi.jpeg" height="300" width="225"> <br>Urmil Trivedi <br> Developer</br><br><a href="mailto:ut24256n@pace.edu">ut24256n@pace.edu</a></td></br>
     <td align="center" valign="center">
-<img src="https://github.com/urmil255/Final-project-react/assets/66735328/ebae30f5-c6f5-4b82-8e10-eb11d5527847" height="300" width="225"><br>Dhyey Dave<br>Developer</br><br><a href="mailto:dd28633n@pace.edu">dd28633n@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Dhyey%20Dave.jpeg" height="300" width="225"><br>Dhyey Dave<br>Developer</br><br><a href="mailto:dd28633n@pace.edu">dd28633n@pace.edu</a></td></br>
     <td align="center" valign="center">
-<img src="https://github.com/urmil255/Final-project-react/assets/66735328/917849dd-a2d0-4560-ab61-2cf44bba09c5" height="300" width="225"><br>Nisarg Bhuva <br>Scrum Master</br><br><a href="mailto:nb95325n@pace.edu">nb95325n@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Nisarg%20Bhuva.jpeg" height="300" width="225"><br>Nisarg Bhuva <br>Scrum Master</br><br><a href="mailto:nb95325n@pace.edu">nb95325n@pace.edu</a></td></br>
 <td align="center" valign="center">
-<img src="https://github.com/urmil255/Final-project-react/assets/66735328/d305b48c-0523-4211-9621-f4d06e35d652
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Krushil%20Sheladiya.jpeg
 " height="300" width="225"><br>Krushil Sheladiya <br>Developer</br><br><a href="mailto:ks84830n@pace.edu">ks84830n@pace.edu</a></td></br>
   </tr>
   <tr>
