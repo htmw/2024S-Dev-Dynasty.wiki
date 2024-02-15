@@ -187,6 +187,6 @@ recommendation engine.
 
 ## Team Working Agreement
 
-[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Work%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Work%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 ***
