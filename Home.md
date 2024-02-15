@@ -66,14 +66,13 @@ recommendation engine.
   </tr>
   <tr>
    <td align="center" valign="center">
-<img src="https://github.com/urmil255/Final-project-react/assets/66735328/22900d08-0efd-473e-9f54-5718e4094876" height="300" width="225"><br>Bhavik Chopra <br>Data Scientist</br><br><a href="mailto:bc04992n@pace.edu">bc04992n@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Bhavik%20Chopra.jpeg" height="300" width="225"><br>Bhavik Chopra <br>Data Scientist</br><br><a href="mailto:bc04992n@pace.edu">bc04992n@pace.edu</a></td></br>
     <td align="center" valign="center">
-<img src="https://github.com/urmil255/Final-project-react/assets/66735328/47035587-a126-4167-bcea-aa4cc8e1de53" height="300" width="225"><br>Mahesh Nakka <br>QA Tester</br><br><a href="mailto:mn01776n@pace.edu">mn01776n@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Mahesh%20Nakka.jpeg" height="300" width="225"><br>Mahesh Nakka <br>QA Tester</br><br><a href="mailto:mn01776n@pace.edu">mn01776n@pace.edu</a></td></br>
 <td align="center" valign="center">
-<img src="https://github.com/urmil255/Final-project-react/assets/66735328/6bc8fa47-0624-4312-a845-695da3981502" height="300" width="225"><br>Shane Parmar <br>Product Owner</br><br><a href="mailto:sp91003n@pace.edu">sp91003n@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Shane%20Parmar.jpeg" height="300" width="225"><br>Shane Parmar <br>Product Owner</br><br><a href="mailto:sp91003n@pace.edu">sp91003n@pace.edu</a></td></br>
 <td align="center" valign="center">
-<img src="https://github.com/urmil255/Final-project-react/assets/66735328/2059ec8a-d1a0-4863-8757-b41c70eb915f
-" height="300" width="225"><br>Vijay Devkate <br>ML Engineer</br><br><a href="mailto:vd19129@pace.edu">vd19129@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Vijay%20Devkate.jpeg" height="300" width="225"><br>Vijay Devkate <br>ML Engineer</br><br><a href="mailto:vd19129@pace.edu">vd19129@pace.edu</a></td></br>
   </tr>
 </table>
 
