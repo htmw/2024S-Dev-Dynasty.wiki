@@ -70,7 +70,7 @@ recommendation engine.
     <td align="center" valign="center">
 <img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Mahesh%20Nakka.jpeg" height="300" width="225"><br>Mahesh Nakka <br>QA Tester</br><br><a href="mailto:mn01776n@pace.edu">mn01776n@pace.edu</a></td></br>
 <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Shane%20Parmar.jpeg" height="300" width="225"><br>Shane Parmar <br>Product Owner</br><br><a href="mailto:sp91003n@pace.edu">sp91003n@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Shane%20Parmar.jpeg" height="300" width="225"><br>Shane Parmar <br>Product Owner/Developer</br><br><a href="mailto:sp91003n@pace.edu">sp91003n@pace.edu</a></td></br>
 <td align="center" valign="center">
 <img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Vijay%20Devkate.jpeg" height="300" width="225"><br>Vijay Devkate <br>ML Engineer</br><br><a href="mailto:vd19129@pace.edu">vd19129@pace.edu</a></td></br>
   </tr>
