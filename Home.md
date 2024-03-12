@@ -202,7 +202,7 @@ recommendation engine.
 
 # Additional Project Artifacts
 
-##User Stories
+## User Stories
 
 [User Stories as PDF](https://github.com/htmw/2024S-Dev-Dynasty/wiki) | <a id="raw-url"[ href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/Work%20Agreement.docx](https://github.com/htmw/2024S-Dev-Dynasty/wiki)">Download User Stories as Excel</a>
 ***
