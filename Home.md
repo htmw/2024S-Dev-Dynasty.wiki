@@ -200,11 +200,14 @@ recommendation engine.
 ## Diagrams
 [Conceptual Architecture Diagram](https://github.com/htmw/2024S-Dev-Dynasty/wiki)
 
+##Sprint Burndown Charts and Completed Tasks
+1. [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Dev-Dynasty/wiki) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Dev-Dynasty/wiki)
+
 # Additional Project Artifacts
 
 ## User Stories
 
-[View User Stories as PDF](https://github.com/htmw/2024S-Dev-Dynasty) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty">Download User Stories as Excel</a>
+[View User Stories as PDF](https://github.com/htmw/2024S-Dev-Dynasty/wiki) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty">Download User Stories as Excel</a>
 
 ## Test Cases
 
