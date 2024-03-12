@@ -178,6 +178,12 @@ recommendation engine.
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/develirable%201.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/develirable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
+### Sprint 2
+
+1. [Watch Deliverable 2 Presentation Video](https://github.com/htmw/2024S-Dev-Dynasty/wiki) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty)
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Dev-Dynasty)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+
 
 ## Retrospectives
 
