@@ -204,6 +204,10 @@ recommendation engine.
 
 ## User Stories
 
-[User Stories as PDF](https://github.com/htmw/2024S-Dev-Dynasty) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty">Download User Stories as Excel</a>
+[View User Stories as PDF](https://github.com/htmw/2024S-Dev-Dynasty) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty">Download User Stories as Excel</a>
+
+## Test Cases
+
+[View Test Cases as PDF](https://github.com/htmw/2024S-Dev-Dynasty) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty">Download Test Cases as Excel</a>
 
 ***
