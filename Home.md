@@ -192,8 +192,11 @@ recommendation engine.
 1. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=Njzo5kKOyFI&ab_channel=DevDynasty) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/Sprint%201%20Retrospective.mp4) 
 2. [Watch Sprint 2 Retrospective](https://github.com/htmw/2024S-Dev-Dynasty) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty) 
 
+
 ## Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/Work%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/Work%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
+### Diagrams
+[Conceptual Architecture Diagram](https://github.com/htmw/2024S-Dev-Dynasty/wiki)
 ***
