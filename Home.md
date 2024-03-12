@@ -210,4 +210,8 @@ recommendation engine.
 
 [View Test Cases as PDF](https://github.com/htmw/2024S-Dev-Dynasty) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty">Download Test Cases as Excel</a>
 
+## Acceptance Criteria
+
+[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Dev-Dynasty) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty">Download Acceptance Criteria as Excel</a>
+
 ***
