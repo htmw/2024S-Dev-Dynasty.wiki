@@ -200,7 +200,7 @@ recommendation engine.
 ## Diagrams
 [Conceptual Architecture Diagram](https://github.com/htmw/2024S-Dev-Dynasty/wiki)
 
-##Sprint Burndown Charts and Completed Tasks
+## Sprint Burndown Charts and Completed Tasks
 1. [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Dev-Dynasty/wiki) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Dev-Dynasty/wiki)
 
 # Additional Project Artifacts
