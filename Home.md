@@ -197,6 +197,6 @@ recommendation engine.
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/Work%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/Work%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
-### Diagrams
+## Diagrams
 [Conceptual Architecture Diagram](https://github.com/htmw/2024S-Dev-Dynasty/wiki)
 ***
