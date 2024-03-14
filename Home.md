@@ -204,7 +204,7 @@ recommendation engine.
 1. [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Sprint-burndown.png)
 
 ## Prototype 
-[Watch Prototype Video](https://youtu.be/g2YqTlXZXeQ) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/wiki) 
+[Watch Prototype Video](https://youtu.be/g2YqTlXZXeQ) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Figma_Design_Prototype.mp4) 
 
 # Additional Project Artifacts
 
