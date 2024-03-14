@@ -190,7 +190,7 @@ recommendation engine.
 ### Sprint 1
 
 1. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=Njzo5kKOyFI&ab_channel=DevDynasty) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/Sprint%201%20Retrospective.mp4) 
-2. [Watch Sprint 2 Retrospective](https://github.com/htmw/2024S-Dev-Dynasty/wiki) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/wiki) 
+2. [Watch Sprint 2 Retrospective](https://youtu.be/KHOH5f6Kpu8) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/wiki) 
 
 
 ## Team Working Agreement
@@ -202,6 +202,9 @@ recommendation engine.
 
 ## Sprint Burndown Charts and Completed Tasks
 1. [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Dev-Dynasty/wiki) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Dev-Dynasty/wiki)
+
+## Prototype 
+[Watch Prototype Video](https://youtu.be/g2YqTlXZXeQ) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/wiki) 
 
 # Additional Project Artifacts
 
