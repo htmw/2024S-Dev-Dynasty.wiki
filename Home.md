@@ -200,8 +200,8 @@ recommendation engine.
 ## Diagrams
 [Conceptual Architecture Diagram](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Architecture.png)
 
-## Sprint Burndown Charts and Completed Tasks
-1. [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Dev-Dynasty/wiki) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Dev-Dynasty/wiki)
+## Sprint Burndown Chart
+1. [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Sprint-burndown.png)
 
 ## Prototype 
 [Watch Prototype Video](https://youtu.be/g2YqTlXZXeQ) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/wiki) 
