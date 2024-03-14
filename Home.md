@@ -181,8 +181,8 @@ recommendation engine.
 ### Sprint 2
 
 1. [Watch Deliverable 2 Presentation Video](https://github.com/htmw/2024S-Dev-Dynasty/wiki) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty)
-<br />1a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Dev-Dynasty)
-<br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />1a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Deliverable-2.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Deliverable-2.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 
 
 ## Retrospectives
@@ -190,7 +190,7 @@ recommendation engine.
 ### Sprint 1
 
 1. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=Njzo5kKOyFI&ab_channel=DevDynasty) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/Sprint%201%20Retrospective.mp4) 
-2. [Watch Sprint 2 Retrospective](https://youtu.be/KHOH5f6Kpu8) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/wiki) 
+2. [Watch Sprint 2 Retrospective](https://youtu.be/KHOH5f6Kpu8) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Sprint-2_Retrospective.mp4) 
 
 
 ## Team Working Agreement
@@ -210,14 +210,14 @@ recommendation engine.
 
 ## User Stories
 
-[View User Stories as PDF](https://github.com/htmw/2024S-Dev-Dynasty/wiki) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty">Download User Stories as Excel</a>
+[View User Stories as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/User_Stories_pdf.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/User_Stories.xlsx">Download User Stories as Excel</a>
 
 ## Test Cases
 
-[View Test Cases as PDF](https://github.com/htmw/2024S-Dev-Dynasty) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty">Download Test Cases as Excel</a>
+[View Test Cases as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/test_cases_pdf.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/test_cases_pdf.pdf">Download Test Cases as Excel</a>
 
 ## Acceptance Criteria
 
-[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Dev-Dynasty) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty">Download Acceptance Criteria as Excel</a>
+[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/acceptance_criteria_pdf.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/acceptance%20criteria.xlsx">Download Acceptance Criteria as Excel</a>
 
 ***
