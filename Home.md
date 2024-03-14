@@ -198,7 +198,7 @@ recommendation engine.
 [Team Working Agreement as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/Work%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/Work%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 ## Diagrams
-[Conceptual Architecture Diagram](https://github.com/htmw/2024S-Dev-Dynasty/wiki)
+[Conceptual Architecture Diagram](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Architecture.png)
 
 ## Sprint Burndown Charts and Completed Tasks
 1. [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Dev-Dynasty/wiki) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Dev-Dynasty/wiki)
