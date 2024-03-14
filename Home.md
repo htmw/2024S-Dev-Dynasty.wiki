@@ -180,7 +180,7 @@ recommendation engine.
 
 ### Sprint 2
 
-1. [Watch Deliverable 2 Presentation Video](https://github.com/htmw/2024S-Dev-Dynasty/wiki) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty)
+1. [Watch Deliverable 2 Presentation Video](https://youtu.be/O0ubhMgBNQg) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Sprint-2_Presentation.mp4)
 <br />1a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Deliverable-2.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Deliverable-2.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 
