@@ -214,7 +214,7 @@ recommendation engine.
 
 ## Test Cases
 
-[View Test Cases as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/test_cases_pdf.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/test_cases_pdf.pdf">Download Test Cases as Excel</a>
+[View Test Cases as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/test_cases_pdf.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/test%20cases.xlsx">Download Test Cases as Excel</a>
 
 ## Acceptance Criteria
 
