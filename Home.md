@@ -56,23 +56,23 @@ recommendation engine.
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
 <tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Urmil%20Trivedi.jpeg" height="300" width="225"> <br>Urmil Trivedi <br> Developer</br><br><a href="mailto:ut24256n@pace.edu">ut24256n@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Urmil%20Trivedi.jpeg" height="300" width="225"> <br>Urmil Trivedi <br> Architect/Developer</br><br><a href="mailto:ut24256n@pace.edu">ut24256n@pace.edu</a></td></br>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Dhyey%20Dave.jpeg" height="300" width="225"><br>Dhyey Dave<br>Developer</br><br><a href="mailto:dd28633n@pace.edu">dd28633n@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Dhyey%20Dave.jpeg" height="300" width="225"><br>Dhyey Dave<br>Lead Developer</br><br><a href="mailto:dd28633n@pace.edu">dd28633n@pace.edu</a></td></br>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Nisarg%20Bhuva.jpeg" height="300" width="225"><br>Nisarg Bhuva <br>Scrum Master</br><br><a href="mailto:nb95325n@pace.edu">nb95325n@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Nisarg%20Bhuva.jpeg" height="300" width="225"><br>Nisarg Bhuva <br>Scrum Master/QA</br><br><a href="mailto:nb95325n@pace.edu">nb95325n@pace.edu</a></td></br>
 <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Krushil%20Sheladiya.jpeg" height="300" width="225"><br>Krushil Sheladiya <br>Developer</br><br><a href="mailto:ks84830n@pace.edu">ks84830n@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Krushil%20Sheladiya.jpeg" height="300" width="225"><br>Krushil Sheladiya <br>UI/UX Developer</br><br><a href="mailto:ks84830n@pace.edu">ks84830n@pace.edu</a></td></br>
   </tr>
   <tr>
    <td align="center" valign="center">
 <img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Bhavik%20Chopra.jpeg" height="300" width="225"><br>Bhavik Chopra <br>Data Scientist</br><br><a href="mailto:bc04992n@pace.edu">bc04992n@pace.edu</a></td></br>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Mahesh%20Nakka.jpeg" height="300" width="225"><br>Mahesh Nakka <br>QA Tester</br><br><a href="mailto:mn01776n@pace.edu">mn01776n@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Mahesh%20Nakka.jpeg" height="300" width="225"><br>Mahesh Nakka <br>Backend Developer/QA</br><br><a href="mailto:mn01776n@pace.edu">mn01776n@pace.edu</a></td></br>
 <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Shane%20Parmar.jpeg" height="300" width="225"><br>Shane Parmar <br>Product Owner/Developer</br><br><a href="mailto:sp91003n@pace.edu">sp91003n@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Shane%20Parmar.jpeg" height="300" width="225"><br>Shane Parmar <br>Backend Developer/Product Owner</br><br><a href="mailto:sp91003n@pace.edu">sp91003n@pace.edu</a></td></br>
 <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Vijay%20Devkate.jpeg" height="300" width="225"><br>Vijay Devkate <br>ML Engineer</br><br><a href="mailto:vd19129@pace.edu">vd19129@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Vijay%20Devkate.jpeg" height="300" width="225"><br>Vijay Devkate <br>ML Engineer/UI Designer</br><br><a href="mailto:vd19129@pace.edu">vd19129@pace.edu</a></td></br>
   </tr>
 </table>
 
