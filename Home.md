@@ -184,7 +184,7 @@ recommendation engine.
 <br />1a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Deliverable-2.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Deliverable-2.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 
-### Sprint 2
+### Sprint 3
 
 1. [Watch Deliverable 3 Presentation Video]() | [Click here to download mp4 File]()
 <br />1a. [View Deliverable 3 Presentation Slides as PDF]()
@@ -202,12 +202,12 @@ recommendation engine.
 
 ### Sprint 3 
 
-2. [Watch Sprint 3 Retrospective](https://youtu.be/1at98kzUy6I) | [Click here to download mp4 File]() 
+2. [Watch Sprint 3 Retrospective](https://youtu.be/1at98kzUy6I) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Sprint%203%20Retrospective%20-%20Dev%20Dynasty.mp4) 
 
 ## Sprint Planning ceremony
 ### Sprint 3
 
-1. [Watch Sprint 3 Sprint Planning Ceremony](https://youtu.be/42mYUSK3vfg) | [Click here to download mp4 File]()
+1. [Watch Sprint 3 Sprint Planning Ceremony](https://youtu.be/42mYUSK3vfg) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Sprint-3_Planning_Meeting.mp4)
 
 ## Team Working Agreement
 
