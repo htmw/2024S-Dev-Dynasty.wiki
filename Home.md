@@ -207,7 +207,7 @@ recommendation engine.
 ## Sprint Planning ceremony
 ### Sprint 3
 
-1. [Watch Sprint 3 Sprint Planning Ceremony](https://www.youtube.com/watch?v=Njzo5kKOyFI&ab_channel=DevDynasty) | [Click here to download mp4 File]()
+1. [Watch Sprint 3 Sprint Planning Ceremony](https://youtu.be/42mYUSK3vfg) | [Click here to download mp4 File]()
 
 ## Team Working Agreement
 
