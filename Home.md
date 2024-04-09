@@ -184,14 +184,30 @@ recommendation engine.
 <br />1a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Deliverable-2.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Deliverable-2.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 
+### Sprint 2
+
+1. [Watch Deliverable 3 Presentation Video]() | [Click here to download mp4 File]()
+<br />1a. [View Deliverable 3 Presentation Slides as PDF]()
+<br />1b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 
 ## Retrospectives
 
 ### Sprint 1
 
-1. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=Njzo5kKOyFI&ab_channel=DevDynasty) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/Sprint%201%20Retrospective.mp4) 
+1. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=Njzo5kKOyFI&ab_channel=DevDynasty) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_1/Sprint%201%20Retrospective.mp4)
+
+### Sprint 2 
+
 2. [Watch Sprint 2 Retrospective](https://youtu.be/KHOH5f6Kpu8) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Sprint-2_Retrospective.mp4) 
 
+### Sprint 3 
+
+2. [Watch Sprint 3 Retrospective](https://youtu.be/1at98kzUy6I) | [Click here to download mp4 File]() 
+
+## Sprint Planning ceremony
+### Sprint 3
+
+1. [Watch Sprint 3 Sprint Planning Ceremony](https://www.youtube.com/watch?v=Njzo5kKOyFI&ab_channel=DevDynasty) | [Click here to download mp4 File]()
 
 ## Team Working Agreement
 
