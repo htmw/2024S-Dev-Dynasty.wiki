@@ -224,6 +224,14 @@ recommendation engine.
 
 # Additional Project Artifacts
 
+## Product Personas 
+[Technical Manager](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/1)%20Technical%20Manager.pdf)
+[Fitness Trainer](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/2)%20Fitness%20Trainer.pdf)
+[Remote Working Professional](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/3)%20Remote%20Working%20Professional.pdf)
+[The Commuter](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/4)%20The%20Commuter.pdf)
+[An Aspiring Chef] (https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/5)%20Aspiring%20Chef.pdf)
+
+
 ## User Stories
 
 [View User Stories as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/User_Stories_pdf.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/User_Stories.xlsx">Download User Stories as Excel</a>
