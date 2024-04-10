@@ -227,8 +227,9 @@ recommendation engine.
 ## Product Personas
 1. [Technical Manager](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Technical%20Manager.pdf)
 2. [Fitness Trainer](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Fitness%20Trainer.pdf)
-
-
+3. [Remote Working Professional](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/%20Remote%20Working%20Professional.pdf)
+4. [The Commuter](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/The%20Commuter.pdf)
+5. [Aspiring Chef](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Aspiring%20Chef.pdf)
 
 ## User Stories
 
