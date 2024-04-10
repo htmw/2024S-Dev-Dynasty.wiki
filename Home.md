@@ -226,6 +226,8 @@ recommendation engine.
 
 ## Product Personas 
 
+[Technical Manager] (https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Technical%20Manager.pdf)
+
 
 
 ## User Stories
