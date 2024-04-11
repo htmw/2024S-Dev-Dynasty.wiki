@@ -187,16 +187,18 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 ### Sprint 2
 
 1. [Watch Deliverable 2 Presentation Video](https://youtu.be/O0ubhMgBNQg) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Sprint-2_Presentation.mp4)
-<br />1a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Deliverable-2.pdf)
-<br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Deliverable-2.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Deliverable-2.pdf)
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Deliverable-2.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />2c. [Watch Prototype Video](https://youtu.be/g2YqTlXZXeQ) | [Click here to download MP4 file] (https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Figma_Design_Prototype.mp4)
+<br />2d. [Frontend Source Code](https://github.com/htmw/2024S-Dev-Dynasty/tree/main/moodsphere) | [Backend Source Code](https://github.com/htmw/2024S-Dev-Dynasty/tree/main/moodsphere-backend)
 
 ### Sprint 3
 
 1. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=1l4AR8Jk7A4) | [Click here to download mp4 File]()
-<br />1a. [View Deliverable 3 Presentation Slides as PDF]()
-<br />1b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
-
-2. [Watch Deliverable 3 Application Demo Video]( https://youtu.be/X2SuC-u_Xi8) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Sprint%203%20application%20demo.mp4)
+<br />3a. [View Deliverable 3 Presentation Slides as PDF]()
+<br />3b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+<br />3c. [Watch Deliverable 3 Application Demo Video]( https://youtu.be/X2SuC-u_Xi8) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Sprint%203%20application%20demo.mp4)
+<br />3d. [Frontend Source Code](https://github.com/htmw/2024S-Dev-Dynasty/tree/main/moodsphere) | [Backend Source Code](https://github.com/htmw/2024S-Dev-Dynasty/tree/main/moodsphere-backend)
 
 ## Sprint Burndown Charts and Completed Tasks
 1. [Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/burndown_charts/sprint3_burndown.png)
@@ -231,9 +233,7 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 [ER Diagram](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Diagrams/ER-diagram.JPG) |
 [Context Diagram](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Diagrams/context_diagram.png) |
 [State Diagram](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Diagrams/state_diagram.jpeg)
-
-## Prototype 
-[Watch Prototype Video](https://youtu.be/g2YqTlXZXeQ) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Figma_Design_Prototype.mp4) 
+ 
 
 # Additional Project Artifacts
 
