@@ -257,6 +257,6 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 
 ## Acceptance Criteria
 
-[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/acceptance_criteria_pdf.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Acceptance%20criteria.xlsx">Download Acceptance Criteria as Excel</a>
+[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Acceptance%20criteria.xlsx">Download Acceptance Criteria as Excel</a>
 
 ***
