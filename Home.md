@@ -189,7 +189,7 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 1. [Watch Deliverable 2 Presentation Video](https://youtu.be/O0ubhMgBNQg) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Sprint-2_Presentation.mp4)
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Deliverable-2.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Deliverable-2.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-<br />2c. [Watch Prototype Video](https://youtu.be/g2YqTlXZXeQ) | [Click here to download MP4 file] (https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Figma_Design_Prototype.mp4)
+<br />2c. [Watch Prototype Video](https://youtu.be/g2YqTlXZXeQ) | [Click here to download MP4 file](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Figma_Design_Prototype.mp4)
 <br />2d. [Frontend Source Code](https://github.com/htmw/2024S-Dev-Dynasty/tree/main/moodsphere) | [Backend Source Code](https://github.com/htmw/2024S-Dev-Dynasty/tree/main/moodsphere-backend)
 
 ### Sprint 3
