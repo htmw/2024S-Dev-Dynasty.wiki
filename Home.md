@@ -173,7 +173,8 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 # MoodSphere Final Artifacts
 
 ## Application Manual
-
+MoodSphere Technical Paper
+[View Technical Paper As PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/MoodSphere_Technical%20Paper.pdf)
 # CS691 - Spring 2024 Deliverables
 
 ## Presentations (Sprint Reviews)
