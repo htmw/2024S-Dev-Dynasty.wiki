@@ -170,6 +170,9 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 </table>
  
 ***
+# MoodSphere Final Artifacts
+
+## Application Manual
 
 # CS691 - Spring 2024 Deliverables
 
