@@ -193,6 +193,9 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 <br />1a. [View Deliverable 3 Presentation Slides as PDF]()
 <br />1b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 
+## Sprint Burndown Charts and Completed Tasks
+1. [Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/burndown_charts/sprint3_burndown.png)
+
 ## Retrospectives
 
 ### Sprint 1
@@ -218,9 +221,6 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 
 ## Diagrams
 [Conceptual Architecture Diagram](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Architecture.png)
-
-## Sprint Burndown Chart
-1. [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Sprint-burndown.png)
 
 ## Prototype 
 [Watch Prototype Video](https://youtu.be/g2YqTlXZXeQ) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/Figma_Design_Prototype.mp4) 
