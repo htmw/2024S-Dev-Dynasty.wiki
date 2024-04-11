@@ -115,8 +115,8 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
       <br />React
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/dhyey0011/my-app/assets/76675965/c60496b0-312b-49d0-bf86-ff81a8bcb0a6" title="Django" alt=NodeJS" width="120" height="120"/>
-      <br />Django
+      <img src="https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white" title="Flask" alt="flask" width="120" height="120"/>
+      <br />Flask
     </td>
    </tr>
 </table>
