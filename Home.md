@@ -246,11 +246,11 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 
 ## User Stories
 
-[View User Stories as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/User_Stories_pdf.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/User_Stories.xlsx">Download User Stories as Excel</a>
+[View User Stories as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/User_Stories_pdf.pdf) | <a id="raw-url" href=""https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/ProductBacklog%20(version%201).xlsb.xlsx>Download User Stories as Excel</a>
 
 ## Test Cases
 
-[View Test Cases as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/test_cases_pdf.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/test%20cases.xlsx">Download Test Cases as Excel</a>
+[View Test Cases as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_2/test_cases_pdf.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/TestCases%20(version%201).xlsx">Download Test Cases as Excel</a>
 
 ## Acceptance Criteria
 
