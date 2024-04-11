@@ -204,7 +204,7 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 <br />3d. [Frontend Source Code](https://github.com/htmw/2024S-Dev-Dynasty/tree/main/moodsphere) | [Backend Source Code](https://github.com/htmw/2024S-Dev-Dynasty/tree/main/moodsphere-backend)
 
 ## Sprint Burndown Charts and Completed Tasks
-1. [Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/burndown_charts/sprint3_burndown.png)
+1. [Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/burndown_charts/sprint3_burndown.png) | [Sprint 3 Completed Tasks](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Sprint%203%20Completed%20Stories.png)
 
 ## Retrospectives
 
