@@ -189,9 +189,11 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 
 ### Sprint 3
 
-1. [Watch Deliverable 3 Presentation Video]() | [Click here to download mp4 File]()
+1. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=1l4AR8Jk7A4) | [Click here to download mp4 File]()
 <br />1a. [View Deliverable 3 Presentation Slides as PDF]()
 <br />1b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+
+2. [Watch Deliverable 3 Application Demo Video]( https://youtu.be/X2SuC-u_Xi8) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Sprint%203%20application%20demo.mp4)
 
 ## Sprint Burndown Charts and Completed Tasks
 1. [Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/burndown_charts/sprint3_burndown.png)
