@@ -66,13 +66,13 @@ recommendation engine.
   </tr>
   <tr>
    <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Bhavik%20Chopra.jpeg" height="300" width="225"><br>Bhavik Chopra <br>Data Scientist</br><br><a href="mailto:bc04992n@pace.edu">bc04992n@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Bhavik%20Chopra.jpeg" height="300" width="225"><br>Bhavik Chopra <br>Data Scientist</br><br><a href="mailto:bc04992n@pace.edu">bc04992n@pace.edu</a></br><br><a href="mailto:jbhavik70@gmail.com">jbhavik70@gmail.com</a></td></br>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Mahesh%20Nakka.jpeg" height="300" width="225"><br>Mahesh Nakka <br>Backend Developer/QA</br><br><a href="mailto:mn01776n@pace.edu">mn01776n@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Mahesh%20Nakka.jpeg" height="300" width="225"><br>Mahesh Nakka <br>Backend Developer/QA</br><br><a href="mailto:mn01776n@pace.edu">mn01776n@pace.edu</a></br><br><a href="mailto:maheshsagar258@gmail.com">maheshsagar258@gmail.com</a></td></br>
 <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Shane%20Parmar.jpeg" height="300" width="225"><br>Shane Parmar <br>Backend Developer/Product Owner</br><br><a href="mailto:sp91003n@pace.edu">sp91003n@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Shane%20Parmar.jpeg" height="300" width="225"><br>Shane Parmar <br>Backend Developer/Product Owner</br><br><a href="mailto:sp91003n@pace.edu">sp91003n@pace.edu</a></br><br><a href="mailto:parmarshane23@gmail.com">parmarshane23@gmail.com</a></td></br>
 <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Vijay%20Devkate.jpeg" height="300" width="225"><br>Vijay Devkate <br>ML Engineer/UI Designer</br><br><a href="mailto:vd19129@pace.edu">vd19129@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Vijay%20Devkate.jpeg" height="300" width="225"><br>Vijay Devkate <br>ML Engineer/UI Designer</br><br><a href="mailto:vd19129@pace.edu">vd19129@pace.edu</a></br><br><a href="mailto:vijaycdevkate@gmail.com">vijaycdevkate@gmail.com</a></td></br>
   </tr>
 </table>
 
