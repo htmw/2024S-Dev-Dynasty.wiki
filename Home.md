@@ -56,7 +56,7 @@ recommendation engine.
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
 <tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Urmil%20Trivedi.jpeg" height="300" width="225"> <br>Urmil Trivedi <br> Architect/Developer</br><br><a href="mailto:ut24256n@pace.edu">ut24256n@pace.edu</a><a href="mailto:ut24256n@pace.edu">ut24256n@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Urmil%20Trivedi.jpeg" height="300" width="225"> <br>Urmil Trivedi <br> Architect/Developer</br><br><a href="mailto:ut24256n@pace.edu">ut24256n@pace.edu</a></br><br><a href="mailto:ut24256n@pace.edu">ut24256n@pace.edu</a></td></br>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Dhyey%20Dave.jpeg" height="300" width="225"><br>Dhyey Dave<br>Lead Developer</br><br><a href="mailto:dd28633n@pace.edu">dd28633n@pace.edu</a></td></br>
     <td align="center" valign="center">
