@@ -58,7 +58,7 @@ recommendation engine.
     <td align="center" valign="center">
 <img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Urmil%20Trivedi.jpeg" height="300" width="225"> <br>Urmil Trivedi <br> Architect/Developer</br><br><a href="mailto:ut24256n@pace.edu">ut24256n@pace.edu</a></br><br><a href="mailto:utrivedi330@gmail.com">utrivedi330@gmail.com</a></td></br>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Dhyey%20Dave.jpeg" height="300" width="225"><br>Dhyey Dave<br>Lead Developer</br><br><a href="mailto:dd28633n@pace.edu">dd28633n@pace.edu</a></td></br>
+<img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Dhyey%20Dave.jpeg" height="300" width="225"><br>Dhyey Dave<br>Lead Developer</br><br><a href="mailto:dd28633n@pace.edu">dd28633n@pace.edu</a></br><br><a href="mailto:dhyeydave0011@gmail.com">dhyeydave0011@gmail.com</a></td></br>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Profiles_pictures/Nisarg%20Bhuva.jpeg" height="300" width="225"><br>Nisarg Bhuva <br>Scrum Master/QA</br><br><a href="mailto:nb95325n@pace.edu">nb95325n@pace.edu</a></td></br>
 <td align="center" valign="center">
