@@ -172,6 +172,11 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 ***
 # MoodSphere Final Artifacts
 
+## Final MVP Video
+
+1. [ Watch MoodSphere Final MVP Demo Video](https://www.youtube.com/watch?v=mavAP1rzZAw&ab_channel=DevDynasty)
+2. [Download MoodSphere Final MVP Demo Video](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/MoodSphere_Technical%20Paper.docx)
+
 ## Application Manual
 
 ### MoodSphere Technical Paper
