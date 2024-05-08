@@ -264,7 +264,7 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 
 ## Test Cases
 
-[View Test Cases as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Test%20Cases.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/TestCases%20(version%201).xlsx">Download Test Cases as Excel</a>
+[View Test Cases as PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_4/TestCasesFinal.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_4/TestCasesfianl.xlsx">Download Test Cases as Excel</a>
 
 ## Acceptance Criteria
 
