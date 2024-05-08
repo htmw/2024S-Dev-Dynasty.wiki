@@ -251,7 +251,7 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 
 ### Sprint 4
 
-1. [Watch Sprint 4 Sprint Planning Ceremony](https://youtu.be/bpgdPgGfADA) | [Click here to download mp4 File]()
+1. [Watch Sprint 4 Sprint Planning Ceremony](https://youtu.be/bpgdPgGfADA) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_4/Sprint-4_Planning_Meeting.mp4)
 
 ## Team Working Agreement
 
