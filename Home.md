@@ -175,7 +175,7 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 ## Final MVP Video
 
 1. [ Watch MoodSphere Final MVP Demo Video](https://www.youtube.com/watch?v=mavAP1rzZAw&ab_channel=DevDynasty)
-2. [Download MoodSphere Final MVP Demo Video](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/MoodSphere_Technical%20Paper.docx)
+2. [Download MoodSphere Final MVP Demo Video](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_4/Sprint%204%20Live%20Application%20Demo%20(1).mp4)
 
 ## Application Manual
 
@@ -207,6 +207,7 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 <br />3b. <a id="raw-url" href="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Deliverable-3.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br />3c. [Watch Deliverable 3 Application Demo Video]( https://youtu.be/X2SuC-u_Xi8) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Sprint%203%20application%20demo.mp4)
 <br />3d. [Frontend Source Code](https://github.com/htmw/2024S-Dev-Dynasty/tree/main/moodsphere) | [Backend Source Code](https://github.com/htmw/2024S-Dev-Dynasty/tree/main/moodsphere-backend)
+
 ### Sprint 4
 
 1. [Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=1l4AR8Jk7A4) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Sprint-3-Presentation-Video.mp4)
@@ -241,7 +242,7 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 3. [Watch Sprint 3 Retrospective](https://youtu.be/1at98kzUy6I) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Sprint%203%20Retrospective%20-%20Dev%20Dynasty.mp4) 
 ### Sprint 4
 
-4. [Watch Sprint 4 Retrospective](https://youtu.be/1at98kzUy6I) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Sprint%203%20Retrospective%20-%20Dev%20Dynasty.mp4) 
+4. [Watch Sprint 4 Retrospective](https://youtu.be/1at98kzUy6I) | [Click here to download mp4 File](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_4/Sprint-4-retrospective-Dev-Dynas.mp4) 
 
 ## Sprint Planning ceremony
 ### Sprint 3
