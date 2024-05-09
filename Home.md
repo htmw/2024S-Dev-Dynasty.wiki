@@ -180,7 +180,7 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 
 ## Application Manuals
 ### MoodSphere Installation Manual
-1. [View Installation Manual As PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/MoodSphere_Technical%20Paper.pdf)
+1. [View Installation Manual As PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_4/DEPLOYMENT_MANUAL.pdf)
 2. [Download Installation Manual As Word](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/MoodSphere_Technical%20Paper.docx)
 
 
@@ -189,7 +189,7 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 2. [Download User Manual As Word](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/MoodSphere_Technical%20Paper.docx)
 
 ### MoodSphere Technical Paper
-1. [View Technical Paper As PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_4/DEPLOYMENT_MANUAL.pdf)
+1. [View Technical Paper As PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/MoodSphere_Technical%20Paper.pdf)
 2. [Download Technical Paper As Word](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/MoodSphere_Technical%20Paper.docx)
 # CS691 - Spring 2024 Deliverables
 
