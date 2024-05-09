@@ -3,7 +3,7 @@
 <p align="left">
  <img width="200" height="180" src="https://github.com/urmil255/Final-project-react/assets/66735328/c1416a24-87cf-4128-898f-0323aa0572cf">
 </p>
-Team Email:- dynastydev23915@gmail.com
+Team Email:- <a href="mailto:dynastydev23915@gmail.com">dynastydev23915@gmail.com<a/>
 
 
 # Project Description:
