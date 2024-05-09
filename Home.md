@@ -233,7 +233,7 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 ### Sprint 4 Burndown Charts and Completed Tasks
 3. [Sprint 4 Burndown Chart](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_4/Metrics/Burndown%20Charts/Sprint4Burndown.png) | [Sprint 4 Completed Tasks](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Sprint%203%20Completed%20Stories.png)
 ### Historical and Average Burndown Charts
-4. [Historical Burndown Chart](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/burndown_charts/sprint3_burndown.png) | [Average Burndown Chart](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/Sprint%203%20Completed%20Stories.png)
+4. [Historical Burndown Chart](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/burndown_charts/sprint3_burndown.png) | [Average Burndown Chart](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_4/Metrics/Burndown%20Charts/AvgBurndown.png)
 
 
 ## Retrospectives
