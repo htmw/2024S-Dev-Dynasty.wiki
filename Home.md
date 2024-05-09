@@ -183,6 +183,9 @@ MoodSphere is developed by combining the advancements in fluidity of React for f
 1. [View Installation Manual As PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_4/DEPLOYMENT_MANUAL.pdf)
 2. [Download Installation Manual As Word](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_4/DEPLOYMENT_MANUAL.docx)
 
+### MoodSphere API Documentation
+1. [View API Documentation As PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_4/DEPLOYMENT_MANUAL.pdf)
+2. [Download API Documentation As Word](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_4/DEPLOYMENT_MANUAL.docx)
 
 ### MoodSphere User Manual
 1. [View User Manual As PDF](https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_3/MoodSphere_Technical%20Paper.pdf)
