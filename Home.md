@@ -92,8 +92,8 @@ recommendation engine.
 ## Final Design
 
 <div class="image-container">
-    <img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_4/Final%20design.jpeg" width="500">
-    <img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_4/MVP.jpeg" width="500">
+    <img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_4/Final%20design.jpeg" width="400">
+    <img src="https://github.com/htmw/2024S-Dev-Dynasty/blob/main/Deliverables-Sprint_4/MVP.jpeg" width="400">
 </div>
 
 MoodSphere is developed by combining the advancements in fluidity of React for frontend and the reliability of Flask for backend and Firebase ’s real-time database and authentication, which makes the overall functionally more reliable. Additionally, the power of machine learning was used in this application using a CNN model and was trained in such a way that it could analyze the users’ moods and recommend the music accordingly. Development workflows were created, and tracking was done using Jira, and Visual Studio Code was used for coding tasks. GitHub served as the repository for our codebase, ensuring streamlined updates and team collaboration.
